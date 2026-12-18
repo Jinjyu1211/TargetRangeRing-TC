@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0-windows</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+
+        <AssemblyName>TargetRangeRingTC</AssemblyName>
+        <RootNamespace>TargetRangeRing</RootNamespace>
+        <Version>0.1.0</Version>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="PromeRotation.SDK.TC" Version="0.1.0-preview.2" PrivateAssets="all" />
+        <Compile Remove="tests/**/*.cs;examples/**/*.cs" />
+        <EmbeddedResource Include="tmp_circle.avfx" LogicalName="TargetRangeRing.Resources.tmp_circle" />
+        <EmbeddedResource Include="tmp_donut.avfx" LogicalName="TargetRangeRing.Resources.tmp_donut" />
+    </ItemGroup>
+</Project>

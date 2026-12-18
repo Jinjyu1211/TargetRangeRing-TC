@@ -1,0 +1,21 @@
+[
+  {
+    "id": "target.range.ring.tc",
+    "name": "TargetRangeRingTC",
+    "author": "Jinyu",
+    "description": "繁中服專用 · 目標範圍圈、玩家判定點、自訂技能範圍與 ACR 身位指示器",
+    "version": "0.1.0",
+    "tags": [
+      "utility",
+      "ui",
+      "combat"
+    ],
+    "apiVersion": 13,
+    "referencePromeVersion": "1.3.1.4",
+    "downloadUrl": "https://github.com/Jinjyu1211/TargetRangeRing-TC/releases/download/v0.1.0/target.range.ring.tc.zip",
+    "coverUrl": "",
+    "sourceRepositoryUrl": "https://github.com/Jinjyu1211/TargetRangeRing-TC",
+    "sponsorUrl": "",
+    "sha256": "b08475ac00dd5f0a4cde0894a9606e4edddabb577fe2bcd6b480e13aa0ad2218"
+  }
+]
